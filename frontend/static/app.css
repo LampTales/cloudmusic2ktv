@@ -534,8 +534,8 @@ button:disabled { opacity: .48; cursor: not-allowed; }
   .playlist-page-heading .section-guide { grid-column: 1 / -1; }
   .playlist-layout { display: block; min-height: 0; }
   .playlist-sidebar { display: block; padding: 0; border-right: 0; }
-  .playlist-list { max-height: none; }
-  .playlist-detail { display: none; overflow: visible; padding-right: 0; }
+  .playlist-list, .playlist-detail { overflow: visible; overscroll-behavior: auto; }
+  .playlist-detail { display: none; padding-right: 0; }
   .playlist-layout.is-detail .playlist-sidebar { display: none; }
   .playlist-layout.is-detail .playlist-detail { display: block; }
   .playlist-back { display: inline-block; }
